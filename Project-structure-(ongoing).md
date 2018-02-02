@@ -9,6 +9,9 @@ GitHub labels should be used for marking issue type and progress through workflo
 
 ## Overview
 
+Overview of Issue types structure:
+![Isse types structure](https://raw.githubusercontent.com/gr8events/designdocuments/master/images/ItemsStructure.png)
+
 ## Theme
 Themes are used to categorize issues into high-level (abstract) focus areas. In general, themes are 'grouping items' and do not define specific customer value or deliverable items.
 
